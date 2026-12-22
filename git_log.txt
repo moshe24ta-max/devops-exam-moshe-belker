@@ -1,0 +1,4 @@
+e21622d first commit
+f73bc2d Add git_log.txt
+e03f7fe add linux answers
+f43faf5 add readme
