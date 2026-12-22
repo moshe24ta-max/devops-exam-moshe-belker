@@ -1,0 +1,11 @@
+	Q1
+	pwd
+	cd ..
+	
+	Q2
+	mkdir logs && touch logs/app.log
+	
+	Q3
+	ls /etc > list_etc.txt
+	
+	
